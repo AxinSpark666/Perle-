@@ -2608,5 +2608,14 @@ window.BADGE_HISTORY = [
     "scholar": 82594,
     "speed_demon": 24268,
     "human_captcha": 59514
+  },
+  {
+    "date": "2026-12-13",
+    "timestamp": 1797163232278,
+    "newcomer": 127293,
+    "researcher": 102881,
+    "scholar": 82594,
+    "speed_demon": 24268,
+    "human_captcha": 59514
   }
 ];
